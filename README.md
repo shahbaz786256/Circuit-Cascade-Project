@@ -10,14 +10,14 @@
 
 ```text
 Circuit-Cascade/
-├── PH2_26F-0715_Shahbaz.cpp          # Phase 2: all logic inside main() (no functions, no files)
-├── PH3_26F-0715_Shahbaz.cpp          # Phase 3: 35 functions + highscores.txt persistence
-├── PH23_26F-0715_Shahbaz_Report.pdf  # Full project report (Parts A & B, test logs, reflection)
 ├── screenshots/                      # Terminal screenshots used in README & Report
 │   ├── shot1_level1.png
 │   ├── shot2_v1_stage1.png
 │   ├── shot3_hint_v4.png
 │   └── shot4_phase3_files.png
+├── PH23_26F-0715_Shahbaz_Report.pdf  # Full project report (Parts A & B, test logs, reflection)
+├── PH2_26F-0715_Shahbaz.cpp          # Phase 2: all logic inside main() (no functions, no files)
+├── PH3_26F-0715_Shahbaz.cpp          # Phase 3: 35 functions + highscores.txt persistence
 └── README.md
 ```
 
